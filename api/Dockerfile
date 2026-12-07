@@ -13,7 +13,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/ ./cmd/server ./cmd/migrate ./cmd/import-supabase
 
 # ---------- çalıştırma ----------
-FROM alpine:3.24
+FROM alpine:3.25
 
 # ca-certificates: Google OAuth ve taşıma sırasında Supabase'e TLS için
 # tzdata: APP_TIMEZONE değeri için
